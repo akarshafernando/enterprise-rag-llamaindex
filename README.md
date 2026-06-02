@@ -1,5 +1,4 @@
 
-
 📚 Enterprise RAG System (LlamaIndex + Chroma + Gemini)
 
 An Enterprise Retrieval-Augmented Generation (RAG) system built using LlamaIndex, Google Gemini models, and ChromaDB.
