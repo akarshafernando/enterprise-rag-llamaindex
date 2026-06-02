@@ -1,0 +1,1 @@
+#HuggingFaceEmbedding(model_name="BAAI/bge-small-en") # for future use
